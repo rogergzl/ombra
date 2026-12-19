@@ -10,7 +10,7 @@ msgstr "输入名称"
 
 #: src/ombra/clip_ops.cpp
 msgid "A name can't contain \\ / : * ? \" < > |"
-msgstr "名称不能包含 \\ / : * ? ” < > |"
+msgstr "名称不能包含 \\ / : * ? \" < > |"
 
 #: src/ombra/clip_ops.cpp
 msgid "Windows keeps that name for itself"
