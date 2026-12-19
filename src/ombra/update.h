@@ -131,7 +131,7 @@ inline constexpr const char* kInstallerAssetName = "Ombra-Setup.exe";
 // than releases/latest: the notes of every release since this one come with it.
 inline constexpr size_t kFeedPageSize = 20;
 inline constexpr const wchar_t* kDefaultUpdateFeed =
-    L"https://api.github.com/repos/Zyrecx/ombra/releases?per_page=20";
+    L"https://api.github.com/repos/rogergzl/ombra/releases?per_page=20";
 
 // ---- Process side ----
 
