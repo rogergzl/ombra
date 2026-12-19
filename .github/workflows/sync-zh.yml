@@ -83,7 +83,7 @@ jobs:
           $v = "${{ needs.sync.outputs.version }}"
           $tag = "v$v"
           $title = "Ombra $v 简体中文版"
-          $notes = "自动同步上游 v$v 编译的简体中文版（已把更新检查指向本仓库）。未签名，首次运行 SmartScreen 选择“仍要运行”。"
+          $notes = "自动同步上游 v$v 编译的简体中文版（已把更新检查指向本仓库）。未签名，首次运行 SmartScreen 请选择「仍要运行」。"
           if (git rev-parse -q --verify "refs/tags/$tag" 2>$null) {
             gh release create $tag out/installer/Ombra-Setup.exe out/installer/Ombra-Portable.zip --title $title --notes $notes
           } else {
