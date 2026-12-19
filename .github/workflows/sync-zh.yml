@@ -18,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: zh
+          ref: main
           fetch-depth: 0
 
       - name: Merge upstream main
@@ -32,11 +32,11 @@ jobs:
           if ! git merge --no-edit upstream/main; then
             git merge --abort || true
             gh issue create --repo "$GITHUB_REPOSITORY" \
-              --title "同步上游冲突：需要手动合并 zh 分支" \
-              --body "上游改动与中文补丁冲突，本次未编译。请本地执行：git fetch upstream && git checkout zh && git merge upstream/main 解决后推送。"
+              --title "同步上游冲突：需要手动合并 main 分支" \
+              --body "上游改动与中文补丁冲突，本次未编译。请本地执行：git fetch upstream && git checkout main && git merge upstream/main 解决后推送。"
             exit 1
           fi
-          git push origin zh
+          git push origin main
 
       - name: Detect new upstream version
         id: ver
@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: zh
+          ref: main
           fetch-depth: 0
 
       - name: Build
