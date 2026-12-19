@@ -351,7 +351,7 @@ msgstr "{0} 已安装 · {1} 已退出"
 #: src/ombra-ui/addons_page.cpp
 #: src/ombra-ui/screens.cpp
 msgid "Off"
-msgstr "离开"
+msgstr "关闭"
 
 #. {0}, {1}... are filled in; keep them, in any order
 #: src/ombra-ui/addons_page.cpp
@@ -1330,12 +1330,12 @@ msgstr "一窗"
 #: src/ombra-ui/screens.cpp
 #: src/ombra-ui/setup_screen.cpp
 msgid "Dark"
-msgstr "黑暗的"
+msgstr "深色"
 
 #: src/ombra-ui/screens.cpp
 #: src/ombra-ui/setup_screen.cpp
 msgid "Light"
-msgstr "光"
+msgstr "浅色"
 
 #: src/ombra-ui/screens.cpp
 #: src/ombra-ui/setup_screen.cpp
@@ -1927,7 +1927,7 @@ msgstr "Inter 和 Geist 与 Ombra 合作；系统是Windows自带的。"
 #: src/ombra-ui/screens.cpp
 #: src/ombra-ui/setup_screen.cpp
 msgid "Corners"
-msgstr "角球"
+msgstr "圆角"
 
 #: src/ombra-ui/screens.cpp
 msgid "How round every card, button and menu is."
@@ -2605,7 +2605,7 @@ msgstr "启动"
 #: src/ombra-ui/screens.cpp
 #: src/ombra-ui/setup_screen.cpp
 msgid "Start with Windows"
-msgstr "从 Windows 开始"
+msgstr "随 Windows 启动"
 
 #: src/ombra-ui/screens.cpp
 msgid "Ombra starts in the background when you sign in, so the replay buffer is ready before your first game."
@@ -3571,7 +3571,7 @@ msgstr "或者仅在游戏运行时"
 
 #: src/ombra-ui/setup_screen.cpp
 msgid "Ready when a game starts"
-msgstr "比赛开始时准备就绪"
+msgstr "游戏开始时即就绪"
 
 #: src/ombra-ui/setup_screen.cpp
 msgid "Audio in your clips"
@@ -3603,7 +3603,7 @@ msgstr "你的剪辑"
 
 #: src/ombra-ui/setup_screen.cpp
 msgid "Where they go, and where the replay waits until you save."
-msgstr "它们去了哪里，以及重播等待您保存的地方。"
+msgstr "片段保存到哪里，以及回放缓冲存放在哪里。"
 
 #: src/ombra-ui/setup_screen.cpp
 msgid "Clip folder"
@@ -3611,7 +3611,7 @@ msgstr "剪辑文件夹"
 
 #: src/ombra-ui/setup_screen.cpp
 msgid "Keep the replay in"
-msgstr "保留重播"
+msgstr "回放缓冲存放位置"
 
 #. {0}, {1}... are filled in; keep them, in any order
 #: src/ombra-ui/setup_screen.cpp
@@ -3693,7 +3693,7 @@ msgstr "剪辑未保存"
 
 #: src/ombra-ui/toast_window.cpp
 msgid "Nothing new to save"
-msgstr "没有什么可保存的新内容"
+msgstr "没有新的内容可保存"
 
 #: src/ombra-ui/toast_window.cpp
 msgid "Already in the last clip"
